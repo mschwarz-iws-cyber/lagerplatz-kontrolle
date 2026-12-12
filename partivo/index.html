@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partivo – Datenschutz &amp; Support</title>
+<style>
+/* Layout wie bei Countivo/Löschfuchs: schmale Lesespalte, Kopf mit App-Symbol, Datenschutz + Support mit Sprungmarken */
+:root{
+  --bg:#f4f6fa; --surface:#ffffff; --fg:#14213a; --muted:#56637a; --line:#d9e0ec;
+  --accent:#1f5fbf; --accent-soft:#e7effb; --signal:#f58c1a;
+  --font-body:system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#0c1424; --surface:#131e33; --fg:#e7ecf5; --muted:#9aa8c0; --line:#26344f;
+  --accent:#7fb0ff; --accent-soft:#1a2a47; color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 var(--font-body)}
+.wrap{max-width:760px;margin:0 auto;padding:32px 16px 64px;display:flex;flex-direction:column;gap:20px}
+header{display:flex;align-items:center;gap:16px}
+.mark{width:56px;height:56px;border-radius:14px;background:#1f5fbf;display:grid;place-items:center;flex:none;position:relative;box-shadow:inset 0 -6px 0 rgba(0,0,0,.12)}
+.mark svg{width:32px;height:32px}
+header small{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1,h2{font-weight:800;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:36px}
+h2{font-size:26px}
+h3{font-size:18px;margin:18px 0 4px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav a{padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--fg);text-decoration:none;font-weight:600;font-size:15px}
+nav a:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:6px}
+section p,section li{max-width:65ch}
+p{margin:4px 0}
+ul{margin:4px 0;padding-left:22px}
+li{margin:3px 0}
+a{color:var(--accent)}
+.key{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;font-weight:600}
+.addr{font-style:normal;line-height:1.5}
+dl{margin:0;display:grid;gap:12px}
+dt{font-weight:700}
+dd{margin:2px 0 0;color:var(--muted)}
+footer{color:var(--muted);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><rect x="5" y="9" width="22" height="16" rx="3" fill="#fff"/><path d="M5 14h22" stroke="#1f5fbf" stroke-width="2"/><rect x="13" y="6" width="6" height="5" rx="1.5" fill="#fff"/><circle cx="24" cy="24" r="6" fill="#f58c1a"/><path d="M22 26l4-4" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>
+    <div><small>Ersatzteillager · Marc Schwarz</small><h1>Partivo</h1></div>
+  </header>
+  <nav aria-label="Inhalt"><a href="#datenschutz">Datenschutzerklärung</a><a href="#support">Support &amp; Hilfe</a><a href="#english">English</a></nav>
+
+  <section id="datenschutz" aria-labelledby="h-ds">
+    <h2 id="h-ds">Datenschutzerklärung</h2>
+    <p class="key">Kurz gesagt: Die App erhebt keine personenbezogenen Daten. Alles, was du in Partivo einträgst, bleibt auf deinem Gerät.</p>
+
+    <h3>Verantwortlicher</h3>
+    <address class="addr">Marc Schwarz<br>Im Hofacker 7a<br>56220 Urmitz<br>E-Mail: <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a></address>
+
+    <h3>Welche Daten die App verarbeitet</h3>
+    <p>Ersatzteile, Lager, Werkzeuge, Kunden, Anlagen, Buchungen, Arbeitsberichte mit Unterschriften, Fotos, Firmenlogo und Einstellungen werden ausschließlich lokal auf deinem Gerät gespeichert. Der Anbieter der App hat darauf keinen Zugriff. Die App hat keine Server, kein Benutzerkonto, keine Werbung, keine Analyse- oder Tracking-Dienste und setzt keine Cookies.</p>
+    <p>Trägst du Daten deiner Kunden ein (z. B. Namen, Anschriften oder Unterschriften in Arbeitsberichten), bist du für diese Daten selbst verantwortlich. Sie verlassen dein Gerät nur, wenn du selbst einen Bericht als PDF teilst oder eine Sicherung bzw. einen Export anlegst.</p>
+
+    <h3>Sicherungen und Export</h3>
+    <p>Die automatische Sicherung speichert eine Kopie deiner Daten auf dem Gerät und – wenn du das einstellst – in einem Ordner deiner Wahl, z. B. in deinem iCloud Drive. Dieser Ordner gehört dir; der Anbieter hat darauf keinen Zugriff. Für iCloud Drive gilt die <a href="https://www.apple.com/de/legal/privacy/">Datenschutzrichtlinie von Apple</a>.</p>
+
+    <h3>Berechtigungen</h3>
+    <ul>
+      <li><b>Kamera</b>: zum Scannen von Barcodes und QR-Codes und für Fotos von Ersatzteilen und Werkzeugen. Die Bilder werden nur auf deinem Gerät gespeichert.</li>
+      <li><b>Fotos</b>: nur wenn du selbst ein Foto auswählst (Teil, Werkzeug, Arbeitsbericht oder Firmenlogo). Die App bekommt nur die ausgewählten Fotos – auf deine übrige Mediathek hat sie keinen Zugriff.</li>
+      <li><b>Dateien</b>: nur wenn du selbst einen Ordner für Sicherungen oder eine Datei für den Import auswählst.</li>
+    </ul>
+
+    <h3>App Store und Vollversion</h3>
+    <p>Beim Laden der App aus dem App Store verarbeitet Apple Daten wie deine Apple-ID und den Kaufvorgang. Darauf hat der Anbieter keinen Einfluss. Details: <a href="https://www.apple.com/de/legal/privacy/">Datenschutzrichtlinie von Apple</a>.</p>
+    <p>Die Vollversion wird als In-App-Kauf über Apple abgewickelt. Die App erfährt dabei nur, ob die Vollversion gekauft wurde – Zahlungs- und Kontodaten verarbeitet allein Apple.</p>
+
+    <h3>TestFlight</h3>
+    <p>Wenn du eine Testversion über Apples TestFlight nutzt, verarbeitet Apple Daten wie Absturzberichte und dein Feedback und stellt sie dem Anbieter zur Verfügung, soweit du dem zugestimmt hast.</p>
+
+    <h3>Löschen</h3>
+    <p>Wenn du die App löschst, werden alle in der App gespeicherten Daten entfernt. Sicherungen in einem selbst gewählten Ordner bleiben erhalten, bis du sie dort löschst.</p>
+
+    <h3>Deine Rechte</h3>
+    <p>Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Da der Anbieter keine Daten von dir erhält, liegen ihm in der Regel keine Daten zu deiner Person vor. Fragen richtest du an die oben genannte Adresse.</p>
+    <p style="color:var(--muted);font-size:15px">Stand: Dezember 2026</p>
+  </section>
+
+  <section id="support" aria-labelledby="h-sp">
+    <h2 id="h-sp">Support &amp; Hilfe</h2>
+    <p>Fragen, Fehler oder Wünsche? Schreib an <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a>. Bitte nenne die App-Version (unter Mehr → Einstellungen) und dein Gerät.</p>
+    <dl>
+      <div><dt>Was kann die Gratisversion?</dt><dd>Bis zu 10 Ersatzteile, 5 Werkzeuge, 1 Lager, 1 Kunde und 3 Arbeitsberichte. Beispieldaten zum Ausprobieren sind unbegrenzt. Die Vollversion (einmaliger Kauf, kein Abo) hebt alle Grenzen auf und erlaubt eigenes Firmenlogo und Hausfarbe im Arbeitsbericht.</dd></div>
+      <div><dt>Ich habe ein neues Gerät – wie bekomme ich die Vollversion wieder?</dt><dd>Mit derselben Apple-ID anmelden, dann unter Mehr → Einstellungen → Vollversion „Kauf wiederherstellen“ tippen. Der Kauf wird nicht erneut berechnet.</dd></div>
+      <div><dt>Wie werden Teile über einen Arbeitsbericht ausgebucht?</dt><dd>Im Arbeitsbericht die verbrauchten Teile mit Menge und Lagerort eintragen, unterschreiben lassen und „Abschließen“ tippen. Erst dann werden die Teile aus dem Lager ausgebucht. Ein abgeschlossener Bericht kann storniert werden – die Teile werden dann zurückgebucht.</dd></div>
+      <div><dt>Wie sichere ich meine Daten?</dt><dd>Partivo sichert jede Nacht um 0 Uhr automatisch. Unter Mehr → Einstellungen → Sicherung kannst du zusätzlich einen Ordner wählen, z. B. in iCloud Drive.</dd></div>
+      <div><dt>Kann ich Arbeitsberichte ausschalten?</dt><dd>Ja, unter Mehr → Einstellungen → Bereiche.</dd></div>
+    </dl>
+  </section>
+
+  <section id="english" aria-labelledby="h-en" lang="en">
+    <h2 id="h-en">English</h2>
+    <p class="key">Partivo does not collect any personal data. Everything you enter stays on your device.</p>
+    <p>Spare parts, stores, tools, customers, work reports with signatures, photos and settings are stored only on your device. There are no servers, no accounts, no ads and no tracking. The camera is used for scanning and photos of parts; the photo library only for photos you pick yourself. Backups are saved on the device and, if you choose, in a folder of your own (e.g. iCloud Drive). The full version is an in-app purchase handled by Apple.</p>
+    <p>Support: <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a> – please include the app version and your device. To restore the full version on a new device: More → Settings → Full Version → Restore Purchase.</p>
+  </section>
+  <footer>Partivo · Marc Schwarz, Urmitz</footer>
+</div>
+</body>
+</html>
