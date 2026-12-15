@@ -1,115 +1,199 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Countivo – Datenschutz &amp; Support</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Countivo – Datenschutz &amp; Support</title><meta name="description" content="Countivo: Datenschutzerklärung und Support / Privacy Policy and Support">
+<meta name="color-scheme" content="light dark">
 <style>
-/* Layout: schmale Lesespalte, Kopf mit App-Symbol, zwei Teile (Datenschutz, Support) mit Sprungmarken */
-:root{
-  --bg:#f4f6fa; --surface:#ffffff; --fg:#14213a; --muted:#56637a; --line:#d9e0ec;
-  --accent:#1f5fbf; --accent-soft:#e6eefb; --signal:#ffb020;
-  --font-display:"Barlow Condensed","Arial Narrow",sans-serif;
-  --font-body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:light;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0c1424; --surface:#131e33; --fg:#e7ecf5; --muted:#9aa8c0; --line:#26344f;
-  --accent:#7ea6f2; --accent-soft:#1a2a4a; --signal:#ffb020; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#0c1424; --surface:#131e33; --fg:#e7ecf5; --muted:#9aa8c0; --line:#26344f;
-  --accent:#7ea6f2; --accent-soft:#1a2a4a; --signal:#ffb020; color-scheme:dark}
-*{box-sizing:border-box}
-html,body{margin:0}
-body{background:var(--bg);color:var(--fg);font:17px/1.6 var(--font-body)}
-.wrap{max-width:760px;margin:0 auto;padding:32px 16px 64px;display:flex;flex-direction:column;gap:20px}
-header{display:flex;align-items:center;gap:16px}
-.mark{width:56px;height:56px;border-radius:14px;background:var(--accent);display:grid;place-items:center;flex:none;box-shadow:inset 0 -6px 0 rgba(0,0,0,.12)}
-.mark svg{width:32px;height:32px}
-header small{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-h1,h2{font-family:var(--font-display);font-weight:700;line-height:1.1;text-wrap:balance;margin:0}
-h1{font-size:38px}
-h2{font-size:28px}
-h3{font-size:18px;margin:18px 0 4px}
-nav{display:flex;gap:8px;flex-wrap:wrap}
-nav a{padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--fg);text-decoration:none;font-weight:600;font-size:15px}
-nav a:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-section{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:6px}
-section p,section li{max-width:65ch}
-p{margin:4px 0}
-ul{margin:4px 0;padding-left:22px}
-li{margin:3px 0}
-a{color:var(--accent)}
-.key{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;font-weight:600}
-.addr{font-style:normal;line-height:1.5}
-.ph{background:color-mix(in srgb,var(--signal) 30%,transparent);border-radius:4px;padding:0 4px}
-dl{margin:0;display:grid;gap:12px}
-dt{font-weight:700}
-dd{margin:2px 0 0;color:var(--muted)}
-footer{color:var(--muted);font-size:14px;text-align:center}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header>
-    <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M23.2 10.3A9.4 9.4 0 1 0 23.2 21.7" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M12.4 16.3l2.4 2.6 5-5.8" stroke="#ffb020" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-    <div><small>Lagerkontrolle für iPad und iPhone · Marc Schwarz</small><h1>Countivo</h1></div>
-  </header>
-  <nav aria-label="Inhalt"><a href="#datenschutz">Datenschutzerklärung</a><a href="#support">Support &amp; Hilfe</a></nav>
-
-  <section id="datenschutz" aria-labelledby="h-ds">
-    <h2 id="h-ds">Datenschutzerklärung</h2>
-    <p class="key">Kurz gesagt: Die App erhebt keine personenbezogenen Daten. Alles, was Sie eingeben, bleibt auf Ihrem Gerät.</p>
-
-    <h3>Verantwortlicher</h3>
-    <address class="addr">Marc Schwarz<br>Im Hofacker 7a<br>56220 Urmitz<br>E-Mail: <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a></address>
-
-    <h3>Welche Daten die App verarbeitet</h3>
-    <p>Artikel, Lagerplätze, Zählungen, Planungen, Produktfotos, Einstellungen und Sicherungen werden ausschließlich lokal auf Ihrem Gerät gespeichert. Der Anbieter der App hat darauf keinen Zugriff. Die App hat keine Server, kein Benutzerkonto, keine Analyse- oder Werbedienste und setzt keine Cookies.</p>
-
-    <h3>Berechtigungen</h3>
-    <ul>
-      <li><b>Kamera</b>: nur zum Aufnehmen von Produktfotos und zum Scannen von Barcodes, QR-Codes und Lagerplatz-Schildern. Das Kamerabild wird nur auf dem Gerät ausgewertet und weder gespeichert noch übertragen.</li>
-      <li><b>Fotos</b>: nur zum Auswählen von Produktfotos oder eines Firmenlogos.</li>
-      <li><b>Dateien / Ordner</b>: nur wenn Sie in den Einstellungen selbst einen Speicherort wählen oder eine Excel-/CSV-Datei zum Import auswählen. Dorthin legt die App Sicherungen und auf Wunsch Exporte ab.</li>
-    </ul>
-    <p>Sie können jede Berechtigung in den iOS-Einstellungen jederzeit entziehen.</p>
-
-    <h3>Export und Weitergabe</h3>
-    <p>Excel-, CSV- und PDF-Dateien sowie Sicherungen entstehen nur, wenn Sie das auslösen. Sie wählen über das Teilen-Menü von iOS selbst, wohin eine Datei geht (z. B. Dateien-App, E-Mail). Liegt der gewählte Speicherort in iCloud Drive, gelten dafür die Bedingungen von Apple.</p>
-
-    <h3>App Store</h3>
-    <p>Beim Laden der App aus dem App Store verarbeitet Apple Daten wie Ihre Apple-ID und den Kaufvorgang. Darauf hat der Anbieter keinen Einfluss. Details: <a href="https://www.apple.com/de/legal/privacy/">Datenschutzrichtlinie von Apple</a>.</p>
-    <p>Die Vollversion wird als In-App-Kauf über Apple abgewickelt. Die App erfährt dabei nur, ob die Vollversion gekauft wurde – Zahlungs- und Kontodaten verarbeitet allein Apple.</p>
-
-    <h3>Löschen</h3>
-    <p>Wenn Sie die App löschen, werden alle in der App gespeicherten Daten entfernt. Sicherungsdateien, die Sie in einem eigenen Ordner abgelegt haben, löschen Sie dort selbst.</p>
-
-    <h3>Ihre Rechte</h3>
-    <p>Sie haben nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch sowie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Da der Anbieter keine Daten von Ihnen erhält, liegen ihm in der Regel keine Daten zu Ihrer Person vor. Fragen richten Sie an die oben genannte Adresse.</p>
-    <p style="color:var(--muted);font-size:15px">Stand: November 2026</p>
-  </section>
-
-  <section id="support" aria-labelledby="h-sp">
-    <h2 id="h-sp">Support &amp; Hilfe</h2>
-    <p>Fragen, Fehler oder Wünsche? Schreiben Sie an <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a>. Bitte nennen Sie die App-Version (Einstellungen, unten) und Ihr Gerät.</p>
-    <dl>
-      <div><dt>Was kann die Gratisversion?</dt><dd>Bis zu 10 Lagerplätze und ein Werk – Zählen, Lagerplan, Planung und Verlauf sind voll nutzbar. Die Vollversion (einmaliger Kauf, kein Abo) schaltet unbegrenzt viele Lagerplätze, mehrere Werke, Excel-Export und -Import, Scannen, Produktfotos, Lagerplatz-Schilder sowie eigenes Logo und Firmenangaben frei.</dd></div>
-      <div><dt>Ich habe ein neues Gerät – wie bekomme ich die Vollversion wieder?</dt><dd>Mit derselben Apple-ID anmelden, dann unter Einstellungen → Vollversion → „Kauf wiederherstellen“ tippen. Der Kauf wird nicht erneut berechnet.</dd></div>
-      <div><dt>Wie probiere ich die App aus?</dt><dd>Auf der Startseite „Mit Beispieldaten ausprobieren“ tippen. Die Beispieldaten lassen sich unter Einstellungen → Hilfe &amp; Beispieldaten wieder entfernen.</dd></div>
-      <div><dt>Wie sichere ich meine Daten?</dt><dd>Die App sichert jede Nacht um 0:00 Uhr automatisch. Unter Einstellungen → Speicherort können Sie zusätzlich einen Ordner wählen, z. B. in iCloud Drive. Jede Sicherung landet dann auch dort.</dd></div>
-      <div><dt>Wie übertrage ich die Daten auf ein neues Gerät?</dt><dd>Auf dem alten Gerät unter „Verlauf &amp; Export“ → „Sicherung speichern“, auf dem neuen Gerät → „Sicherung laden“ und die Datei wählen.</dd></div>
-      <div><dt>Wie benenne ich Lagerplätze?</dt><dd>Erster Buchstabe = Block, zweiter = Reihe, Zahl = Feld. „AB3“ ist Block A, Reihe B, Feld 3. Schreibweisen wie „A-B-03“ werden ebenfalls erkannt.</dd></div>
-      <div><dt>Wie bekomme ich die Zählung in Excel?</dt><dd>Auf der Seite „Heute“ → „Heutige Zählung → Excel“, oder unter „Verlauf &amp; Export“ einen Zeitraum wählen und „Excel“ tippen.</dd></div>
-      <div><dt>Kann ich Artikel aus Excel übernehmen?</dt><dd>Ja, in der Vollversion: Artikel → „Import Excel“. Die App erkennt die Spalten selbst; unter „Vorlage herunterladen“ gibt es eine passende Excel-Datei.</dd></div>
-      <div><dt>Wie drucke ich Lagerplatz-Schilder?</dt><dd>In der Vollversion: Lagerplan → „Schilder drucken“. Der QR-Code auf dem Schild öffnet beim Scannen direkt den Lagerplatz.</dd></div>
-      <div><dt>Kann ich mein Firmenlogo verwenden?</dt><dd>Ja, in der Vollversion unter Einstellungen → Erscheinungsbild. Dort stellen Sie auch die Farben ein.</dd></div>
-    </dl>
-  </section>
-  <footer>Countivo (früher Lagerplatz-Kontrolle) · Marc Schwarz, Urmitz</footer>
-</div>
-</body>
-</html>
+:root{--bg:#eef2f8;--card:#fff;--fg:#0f2540;--muted:#5b6b80;--line:#dbe3ee;--accent:#1d5fc4;--signal:#ffb21f;--shadow:0 1px 2px rgba(15,37,64,.06),0 10px 30px rgba(15,37,64,.08)}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1522;--card:#122033;--fg:#eaf1fb;--muted:#9fb0c6;--line:#22344d;--accent:#7fb0ff;--shadow:0 10px 30px rgba(0,0,0,.4)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+header{background:linear-gradient(180deg,#ffbd3a,#ffa90f);color:#0f2540;padding:calc(18px + env(safe-area-inset-top)) 20px 22px;box-shadow:0 4px 18px rgba(255,170,15,.35)}
+.hd{max-width:820px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{width:52px;height:52px;border-radius:14px;background:#0f2540;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.logo svg{width:30px;height:30px}
+.hd h1{margin:0;font-size:28px;letter-spacing:.02em;line-height:1}
+.sub{display:none;font-size:13px;font-weight:600;opacity:.8}
+html[lang=de] .sub[data-l=de],html[lang=en] .sub[data-l=en],html[lang=pl] .sub[data-l=pl],html[lang=nl] .sub[data-l=nl],html[lang=fr] .sub[data-l=fr],html[lang=es] .sub[data-l=es]{display:block}
+.sw{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;background:rgba(255,255,255,.35);padding:4px;border-radius:14px}
+.sw button{border:0;background:transparent;font:inherit;font-size:13px;font-weight:700;color:#0f2540;padding:6px 11px;border-radius:10px;cursor:pointer}
+.sw button[aria-pressed=true]{background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+main{max-width:820px;margin:0 auto;padding:22px 16px 48px}
+.lang{display:none}
+html[lang=de] .lang[data-l=de],html[lang=en] .lang[data-l=en],html[lang=pl] .lang[data-l=pl],html[lang=nl] .lang[data-l=nl],html[lang=fr] .lang[data-l=fr],html[lang=es] .lang[data-l=es]{display:block;animation:rise .45s both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+.tabs{display:flex;gap:8px;margin-bottom:18px;position:sticky;top:8px;z-index:5}
+.tabs a{flex:1;text-align:center;text-decoration:none;font-weight:700;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:var(--shadow)}
+.tabs a:hover{border-color:var(--accent);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px;margin-bottom:22px;box-shadow:var(--shadow);scroll-margin-top:70px}
+.eyebrow{margin:0 0 4px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.eyebrow:before{content:"";display:inline-block;width:18px;height:3px;background:var(--signal);border-radius:2px;margin-right:8px;vertical-align:middle}
+h2{margin:0 0 10px;font-size:30px;line-height:1.15}
+h3{margin:22px 0 6px;font-size:17px;color:var(--accent)}
+.lead{font-size:17px;color:var(--muted);margin:0 0 6px}
+p,ul{margin:0 0 10px}ul{padding-left:20px}li{margin-bottom:6px}
+a{color:var(--accent)}.stand{color:var(--muted);font-size:14px;margin-top:18px}
+.faq details{border:1px solid var(--line);border-radius:14px;margin-bottom:10px;background:var(--bg);overflow:hidden;transition:border-color .2s}
+.faq details[open]{border-color:var(--accent)}
+.faq summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-size:22px;line-height:1;color:var(--accent);transition:transform .25s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq details p{padding:0 16px 14px;margin:0;color:var(--muted)}
+@media(max-width:520px){h2{font-size:25px;overflow-wrap:anywhere}.card{padding:22px 18px}}
+.foot{text-align:center;color:var(--muted);font-size:13px}
+</style></head><body>
+<header><div class="hd"><div class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4a12 12 0 1 0 0 24" stroke="#4c8dff" stroke-width="4" stroke-linecap="round"/><path d="M10 16.5l4.5 4.5L26 9" stroke="#ffb21f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div><h1>COUNTIVO</h1><span class="sub" data-l="de">Lagerkontrolle für iPad und iPhone · Marc Schwarz</span><span class="sub" data-l="en">Stock-location checks for iPad and iPhone · Marc Schwarz</span><span class="sub" data-l="pl">Kontrola miejsc magazynowych na iPada i iPhone&#x27;a · Marc Schwarz</span><span class="sub" data-l="nl">Magazijnlocatiecontrole voor iPad en iPhone · Marc Schwarz</span><span class="sub" data-l="fr">Contrôle des emplacements de stock pour iPad et iPhone · Marc Schwarz</span><span class="sub" data-l="es">Control de ubicaciones de almacén para iPad e iPhone · Marc Schwarz</span></div><div class="sw" role="group" aria-label="Language"><button data-sw="de">Deutsch</button><button data-sw="en">English</button><button data-sw="pl">Polski</button><button data-sw="nl">Nederlands</button><button data-sw="fr">Français</button><button data-sw="es">Español</button></div></div></header>
+<main>
+<div class="lang" data-l="de" lang="de">
+<nav class="tabs"><a href="#priv-de">Datenschutz</a><a href="#sup-de">Support</a></nav>
+<section class="card" id="priv-de"><p class="eyebrow">Datenschutz</p><h2>Datenschutzerklärung</h2><p class="lead">Kurz gesagt: Die App erhebt keine personenbezogenen Daten. Alles, was Sie eingeben, bleibt auf Ihrem Gerät.</p>
+<h3>Verantwortlicher</h3><p>Marc Schwarz<br>Im Hofacker 7a<br>56220 Urmitz<br>E-Mail: <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a></p>
+<h3>Welche Daten die App verarbeitet</h3><p>Artikel, Lagerplätze, Zählungen, Planungen, Produktfotos, Einstellungen und Sicherungen werden ausschließlich lokal auf Ihrem Gerät gespeichert. Der Anbieter der App hat darauf keinen Zugriff. Die App hat keine Server, kein Benutzerkonto, keine Analyse- oder Werbedienste und setzt keine Cookies.</p><h3>Berechtigungen</h3><ul><li><b>Kamera</b>: nur zum Aufnehmen von Produktfotos und zum Scannen von Barcodes, QR-Codes und Lagerplatz-Schildern. Das Kamerabild wird nur auf dem Gerät ausgewertet und weder gespeichert noch übertragen.</li><li><b>Fotos</b>: nur zum Auswählen von Produktfotos oder eines Firmenlogos.</li><li><b>Dateien / Ordner</b>: nur wenn Sie in den Einstellungen selbst einen Speicherort wählen oder eine Excel-/CSV-Datei zum Import auswählen. Dorthin legt die App Sicherungen und auf Wunsch Exporte ab.</li></ul><p>Sie können jede Berechtigung in den iOS-Einstellungen jederzeit entziehen.</p>
+<h3>Export und Weitergabe</h3><p>Excel-, CSV- und PDF-Dateien sowie Sicherungen entstehen nur, wenn Sie das auslösen. Sie wählen über das Teilen-Menü von iOS selbst, wohin eine Datei geht (z. B. Dateien-App, E-Mail). Liegt der gewählte Speicherort in iCloud Drive, gelten dafür die Bedingungen von Apple.</p>
+<h3>App Store und Kauf</h3><p>Beim Laden der App aus dem App Store verarbeitet Apple Daten wie Ihre Apple-ID und den Kaufvorgang. Darauf hat der Anbieter keinen Einfluss. Details: <a href="https://www.apple.com/legal/privacy/" rel="noopener">Datenschutzrichtlinie von Apple</a>.</p><p>Die Vollversion wird als In-App-Kauf über Apple abgewickelt. Die App erfährt dabei nur, ob die Vollversion gekauft wurde – Zahlungs- und Kontodaten verarbeitet allein Apple.</p>
+<h3>Löschen</h3><p>Wenn Sie die App löschen, werden alle in der App gespeicherten Daten entfernt. Sicherungsdateien, die Sie in einem eigenen Ordner abgelegt haben, löschen Sie dort selbst.</p><h3>Ihre Rechte</h3><p>Sie haben nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch sowie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Da der Anbieter keine Daten von Ihnen erhält, liegen ihm in der Regel keine Daten zu Ihrer Person vor. Fragen richten Sie an die oben genannte Adresse.</p><h3>Hosting dieser Seite</h3><p>Diese Seite wird über GitHub Pages ausgeliefert. Dabei kann GitHub technisch bedingt Verbindungsdaten (z. B. IP-Adresse) verarbeiten. Die Seite selbst lädt keine externen Schriftarten, Skripte oder Tracker und setzt keine Cookies.</p><p class="stand">Stand: Dezember 2026</p></section>
+<section class="card" id="sup-de"><p class="eyebrow">Support</p><h2>Support &amp; Hilfe</h2><p class="lead">Fragen, Fehler oder Wünsche? Schreiben Sie an <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a>. Bitte nennen Sie die App-Version (Einstellungen, unten) und Ihr Gerät.</p><div class="faq">
+<details><summary>Was kann die Gratisversion?</summary><p>Bis zu 10 Lagerplätze und ein Werk – Zählen, Lagerplan, Planung und Verlauf sind voll nutzbar. Die Vollversion (einmaliger Kauf, kein Abo, 9,99 €) schaltet unbegrenzt viele Lagerplätze, mehrere Werke, Excel-Export und -Import, Scannen, Produktfotos, Lagerplatz-Schilder sowie eigenes Logo und Firmenangaben frei.</p></details>
+<details><summary>Wie kaufe ich die Vollversion?</summary><p>In der App unter Einstellungen → Vollversion → „Freischalten“. Der Kauf läuft als In-App-Kauf über Apple und wird einmalig berechnet.</p></details>
+<details><summary>Ich habe ein neues Gerät – wie bekomme ich die Vollversion wieder?</summary><p>Mit derselben Apple-ID anmelden, dann unter Einstellungen → Vollversion → „Kauf wiederherstellen“ tippen. Der Kauf wird nicht erneut berechnet.</p></details>
+<details><summary>Wie löse ich einen Code ein?</summary><p>App Store öffnen → Profilbild antippen → „Geschenkkarte oder Code einlösen“ und den Code eingeben. Danach in der App „Kauf wiederherstellen“ tippen.</p></details>
+<details><summary>Wie probiere ich die App aus?</summary><p>Auf der Startseite „Mit Beispieldaten ausprobieren“ tippen. Die Beispieldaten lassen sich unter Einstellungen → Hilfe &amp; Beispieldaten wieder entfernen.</p></details>
+<details><summary>Wie sichere ich meine Daten?</summary><p>Die App sichert jede Nacht um 0:00 Uhr automatisch. Unter Einstellungen → Speicherort können Sie zusätzlich einen Ordner wählen, z. B. in iCloud Drive. Jede Sicherung landet dann auch dort.</p></details>
+<details><summary>Wie übertrage ich die Daten auf ein neues Gerät?</summary><p>Auf dem alten Gerät unter „Verlauf &amp; Export“ → „Sicherung speichern“, auf dem neuen Gerät → „Sicherung laden“ und die Datei wählen.</p></details>
+<details><summary>Wie benenne ich Lagerplätze?</summary><p>Erster Buchstabe = Block, zweiter = Reihe, Zahl = Feld. „AB3“ ist Block A, Reihe B, Feld 3. Schreibweisen wie „A-B-03“ werden ebenfalls erkannt.</p></details>
+<details><summary>Wie bekomme ich die Zählung in Excel?</summary><p>Auf der Seite „Heute“ → „Heutige Zählung → Excel“, oder unter „Verlauf &amp; Export“ einen Zeitraum wählen und „Excel“ tippen.</p></details>
+<details><summary>Kann ich Artikel aus Excel übernehmen?</summary><p>Ja, in der Vollversion: Artikel → „Import Excel“. Die App erkennt die Spalten selbst; unter „Vorlage herunterladen“ gibt es eine passende Excel-Datei.</p></details>
+<details><summary>Wie drucke ich Lagerplatz-Schilder?</summary><p>In der Vollversion: Lagerplan → „Schilder drucken“. Der QR-Code auf dem Schild öffnet beim Scannen direkt den Lagerplatz.</p></details>
+<details><summary>Kann ich mein Firmenlogo verwenden?</summary><p>Ja, in der Vollversion unter Einstellungen → Erscheinungsbild. Dort stellen Sie auch die Farben ein.</p></details>
+</div></section>
+<p class="foot">Countivo (früher Lagerplatz-Kontrolle) · Marc Schwarz, Urmitz</p></div>
+<div class="lang" data-l="en" lang="en">
+<nav class="tabs"><a href="#priv-en">Privacy</a><a href="#sup-en">Support</a></nav>
+<section class="card" id="priv-en"><p class="eyebrow">Privacy</p><h2>Privacy Policy</h2><p class="lead">In short: the app does not collect any personal data. Everything you enter stays on your device.</p>
+<h3>Controller</h3><p>Marc Schwarz<br>Im Hofacker 7a<br>56220 Urmitz<br>Email: <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a></p>
+<h3>What data the app processes</h3><p>Items, storage locations, counts, plans, product photos, settings and backups are stored only locally on your device. The app provider has no access to them. The app has no servers, no user account, no analytics or advertising services and sets no cookies.</p><h3>Permissions</h3><ul><li><b>Camera</b>: only for taking product photos and scanning barcodes, QR codes and location labels. The camera image is processed on the device only and is neither stored nor transmitted.</li><li><b>Photos</b>: only for choosing product photos or a company logo.</li><li><b>Files / folders</b>: only if you choose a storage location in the settings yourself or pick an Excel/CSV file to import. The app places backups and, on request, exports there.</li></ul><p>You can revoke any permission at any time in the iOS settings.</p>
+<h3>Export and sharing</h3><p>Excel, CSV and PDF files and backups are only created when you trigger them. You choose where a file goes via the iOS share sheet (e.g. Files app, email). If the chosen location is in iCloud Drive, Apple&#x27;s terms apply to it.</p>
+<h3>App Store and purchase</h3><p>When you download the app from the App Store, Apple processes data such as your Apple ID and the purchase. The provider has no influence on this. Details: <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>.</p><p>The full version is an in-app purchase handled by Apple. The app only learns whether the full version was purchased – payment and account data are processed by Apple alone.</p>
+<h3>Deletion</h3><p>If you delete the app, all data stored in it is removed. Backup files you saved in a folder of your own you delete there yourself.</p><h3>Your rights</h3><p>Under the GDPR you have the right of access, rectification, erasure, restriction of processing and objection, and the right to lodge a complaint with a data protection authority. Since the provider receives no data from you, he generally holds no data about you. Direct questions to the address above.</p><h3>Hosting of this page</h3><p>This page is served via GitHub Pages. GitHub may technically process connection data (e.g. IP address). The page itself loads no external fonts, scripts or trackers and sets no cookies.</p><p class="stand">Last updated: December 2026</p></section>
+<section class="card" id="sup-en"><p class="eyebrow">Support</p><h2>Support &amp; Help</h2><p class="lead">Questions, bugs or wishes? Write to <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a>. Please include the app version (Settings, at the bottom) and your device.</p><div class="faq">
+<details><summary>What does the free version include?</summary><p>Up to 10 storage locations and one plant – counting, storage plan, planning and history are fully usable. The full version (one-time purchase, no subscription, €9.99) unlocks unlimited locations, multiple plants, Excel export and import, scanning, product photos, location labels and your own logo and company details.</p></details>
+<details><summary>How do I buy the full version?</summary><p>In the app under Settings → Full version → “Unlock”. It is an in-app purchase through Apple and is charged once.</p></details>
+<details><summary>I have a new device – how do I get the full version back?</summary><p>Sign in with the same Apple ID, then tap Settings → Full version → “Restore purchase”. You are not charged again.</p></details>
+<details><summary>How do I redeem a code?</summary><p>Open the App Store → tap your profile picture → “Redeem Gift Card or Code” and enter the code. Then tap “Restore purchase” in the app.</p></details>
+<details><summary>How do I try the app?</summary><p>On the start page tap “Try with sample data”. You can remove the sample data again under Settings → Help &amp; sample data.</p></details>
+<details><summary>How do I back up my data?</summary><p>The app backs up automatically every night at 0:00. Under Settings → Storage location you can also choose a folder, e.g. in iCloud Drive. Every backup is then saved there as well.</p></details>
+<details><summary>How do I move my data to a new device?</summary><p>On the old device go to “History &amp; export” → “Save backup”; on the new device → “Load backup” and choose the file.</p></details>
+<details><summary>How do I name storage locations?</summary><p>First letter = block, second = row, number = field. “AB3” is block A, row B, field 3. Spellings like “A-B-03” are recognized as well.</p></details>
+<details><summary>How do I get the count into Excel?</summary><p>On the “Today” page → “Today&#x27;s count → Excel”, or choose a period under “History &amp; export” and tap “Excel”.</p></details>
+<details><summary>Can I import items from Excel?</summary><p>Yes, in the full version: Items → “Import Excel”. The app detects the columns itself; under “Download template” you get a matching Excel file.</p></details>
+<details><summary>How do I print location labels?</summary><p>In the full version: Storage plan → “Print labels”. The QR code on the label opens the location directly when scanned.</p></details>
+<details><summary>Can I use my company logo?</summary><p>Yes, in the full version under Settings → Appearance. You can also set the colors there.</p></details>
+</div></section>
+<p class="foot">Countivo (formerly Lagerplatz-Kontrolle) · Marc Schwarz, Urmitz</p></div>
+<div class="lang" data-l="pl" lang="pl">
+<nav class="tabs"><a href="#priv-pl">Prywatność</a><a href="#sup-pl">Pomoc</a></nav>
+<section class="card" id="priv-pl"><p class="eyebrow">Prywatność</p><h2>Polityka prywatności</h2><p class="lead">Krótko: aplikacja nie zbiera żadnych danych osobowych. Wszystko, co wprowadzisz, pozostaje na Twoim urządzeniu.</p>
+<h3>Administrator</h3><p>Marc Schwarz<br>Im Hofacker 7a<br>56220 Urmitz<br>E-mail: <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a></p>
+<h3>Jakie dane przetwarza aplikacja</h3><p>Artykuły, miejsca magazynowe, zliczenia, plany, zdjęcia produktów, ustawienia i kopie zapasowe są przechowywane wyłącznie lokalnie na Twoim urządzeniu. Dostawca aplikacji nie ma do nich dostępu. Aplikacja nie ma serwerów, konta użytkownika, usług analitycznych ani reklamowych i nie używa plików cookie.</p><h3>Uprawnienia</h3><ul><li><b>Aparat</b>: tylko do robienia zdjęć produktów i skanowania kodów kreskowych, kodów QR i tabliczek miejsc magazynowych. Obraz z aparatu jest przetwarzany tylko na urządzeniu i nie jest zapisywany ani przesyłany.</li><li><b>Zdjęcia</b>: tylko do wyboru zdjęć produktów lub logo firmy.</li><li><b>Pliki / foldery</b>: tylko gdy sam wybierzesz w ustawieniach miejsce zapisu lub plik Excel/CSV do importu. Tam aplikacja zapisuje kopie zapasowe oraz, na życzenie, eksporty.</li></ul><p>Każde uprawnienie możesz w dowolnym momencie cofnąć w ustawieniach iOS.</p>
+<h3>Eksport i udostępnianie</h3><p>Pliki Excel, CSV i PDF oraz kopie zapasowe powstają tylko wtedy, gdy to uruchomisz. Za pomocą menu udostępniania iOS sam wybierasz, dokąd trafi plik (np. aplikacja Pliki, e-mail). Jeśli wybrane miejsce znajduje się w iCloud Drive, obowiązują warunki Apple.</p>
+<h3>App Store i zakup</h3><p>Podczas pobierania aplikacji z App Store Apple przetwarza dane, takie jak Twój Apple ID i proces zakupu. Dostawca nie ma na to wpływu. Szczegóły: <a href="https://www.apple.com/legal/privacy/" rel="noopener">Polityka prywatności Apple</a>.</p><p>Pełna wersja jest sprzedawana jako zakup w aplikacji przez Apple. Aplikacja dowiaduje się tylko, czy pełna wersja została kupiona – dane płatnicze i konta przetwarza wyłącznie Apple.</p>
+<h3>Usuwanie</h3><p>Po usunięciu aplikacji wszystkie zapisane w niej dane zostają usunięte. Pliki kopii zapasowych zapisane we własnym folderze usuwasz tam samodzielnie.</p><h3>Twoje prawa</h3><p>Zgodnie z RODO masz prawo dostępu, sprostowania, usunięcia, ograniczenia przetwarzania i sprzeciwu oraz prawo wniesienia skargi do organu ochrony danych. Ponieważ dostawca nie otrzymuje od Ciebie danych, zazwyczaj nie posiada żadnych danych o Tobie. Pytania kieruj na powyższy adres.</p><h3>Hosting tej strony</h3><p>Ta strona jest udostępniana przez GitHub Pages. GitHub może technicznie przetwarzać dane połączenia (np. adres IP). Sama strona nie ładuje zewnętrznych czcionek, skryptów ani trackerów i nie używa plików cookie.</p><p class="stand">Stan: grudzień 2026</p></section>
+<section class="card" id="sup-pl"><p class="eyebrow">Pomoc</p><h2>Pomoc i wsparcie</h2><p class="lead">Pytania, błędy lub życzenia? Napisz na <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a>. Podaj wersję aplikacji (Ustawienia, na dole) i swoje urządzenie.</p><div class="faq">
+<details><summary>Co oferuje wersja bezpłatna?</summary><p>Do 10 miejsc magazynowych i jeden zakład – zliczanie, plan magazynu, planowanie i historia są w pełni dostępne. Pełna wersja (jednorazowy zakup, bez subskrypcji, 9,99 €) odblokowuje nieograniczoną liczbę miejsc, wiele zakładów, eksport i import Excel, skanowanie, zdjęcia produktów, tabliczki miejsc oraz własne logo i dane firmy.</p></details>
+<details><summary>Jak kupić pełną wersję?</summary><p>W aplikacji: Ustawienia → Pełna wersja → „Odblokuj”. Zakup odbywa się w aplikacji przez Apple i jest rozliczany jednorazowo.</p></details>
+<details><summary>Mam nowe urządzenie – jak odzyskać pełną wersję?</summary><p>Zaloguj się tym samym Apple ID, potem Ustawienia → Pełna wersja → „Przywróć zakup”. Zakup nie jest naliczany ponownie.</p></details>
+<details><summary>Jak zrealizować kod?</summary><p>Otwórz App Store → dotknij zdjęcia profilu → „Zrealizuj kartę podarunkową lub kod” i wpisz kod. Następnie w aplikacji dotknij „Przywróć zakup”.</p></details>
+<details><summary>Jak wypróbować aplikację?</summary><p>Na stronie startowej dotknij „Wypróbuj z danymi przykładowymi”. Dane przykładowe usuniesz w Ustawienia → Pomoc i dane przykładowe.</p></details>
+<details><summary>Jak zabezpieczyć dane?</summary><p>Aplikacja tworzy kopię automatycznie każdej nocy o 0:00. W Ustawienia → Miejsce zapisu możesz dodatkowo wybrać folder, np. w iCloud Drive. Każda kopia trafi też tam.</p></details>
+<details><summary>Jak przenieść dane na nowe urządzenie?</summary><p>Na starym urządzeniu: „Historia i eksport” → „Zapisz kopię”; na nowym → „Wczytaj kopię” i wybierz plik.</p></details>
+<details><summary>Jak nazywać miejsca magazynowe?</summary><p>Pierwsza litera = blok, druga = rząd, liczba = pole. „AB3” to blok A, rząd B, pole 3. Zapisy takie jak „A-B-03” również są rozpoznawane.</p></details>
+<details><summary>Jak przenieść zliczenie do Excela?</summary><p>Na stronie „Dziś” → „Dzisiejsze zliczenie → Excel” albo wybierz okres w „Historia i eksport” i dotknij „Excel”.</p></details>
+<details><summary>Czy mogę zaimportować artykuły z Excela?</summary><p>Tak, w pełnej wersji: Artykuły → „Import Excel”. Aplikacja sama rozpoznaje kolumny; pod „Pobierz szablon” znajdziesz pasujący plik Excel.</p></details>
+<details><summary>Jak wydrukować tabliczki miejsc?</summary><p>W pełnej wersji: Plan magazynu → „Drukuj tabliczki”. Kod QR na tabliczce po zeskanowaniu otwiera miejsce bezpośrednio.</p></details>
+<details><summary>Czy mogę użyć logo firmy?</summary><p>Tak, w pełnej wersji w Ustawienia → Wygląd. Tam ustawisz też kolory.</p></details>
+</div></section>
+<p class="foot">Countivo (dawniej Lagerplatz-Kontrolle) · Marc Schwarz, Urmitz</p></div>
+<div class="lang" data-l="nl" lang="nl">
+<nav class="tabs"><a href="#priv-nl">Privacy</a><a href="#sup-nl">Support</a></nav>
+<section class="card" id="priv-nl"><p class="eyebrow">Privacy</p><h2>Privacyverklaring</h2><p class="lead">Kort gezegd: de app verzamelt geen persoonsgegevens. Alles wat u invoert blijft op uw apparaat.</p>
+<h3>Verantwoordelijke</h3><p>Marc Schwarz<br>Im Hofacker 7a<br>56220 Urmitz<br>E-mail: <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a></p>
+<h3>Welke gegevens de app verwerkt</h3><p>Artikelen, magazijnlocaties, tellingen, planningen, productfoto&#x27;s, instellingen en back-ups worden uitsluitend lokaal op uw apparaat opgeslagen. De aanbieder van de app heeft daar geen toegang toe. De app heeft geen servers, geen gebruikersaccount, geen analyse- of advertentiediensten en plaatst geen cookies.</p><h3>Toestemmingen</h3><ul><li><b>Camera</b>: alleen voor het maken van productfoto&#x27;s en het scannen van barcodes, QR-codes en locatielabels. Het camerabeeld wordt alleen op het apparaat verwerkt en niet opgeslagen of verzonden.</li><li><b>Foto&#x27;s</b>: alleen voor het kiezen van productfoto&#x27;s of een bedrijfslogo.</li><li><b>Bestanden / mappen</b>: alleen wanneer u zelf in de instellingen een opslaglocatie kiest of een Excel-/CSV-bestand voor import selecteert. Daar plaatst de app back-ups en, op verzoek, exports.</li></ul><p>U kunt elke toestemming op elk moment intrekken in de iOS-instellingen.</p>
+<h3>Export en delen</h3><p>Excel-, CSV- en pdf-bestanden en back-ups ontstaan alleen wanneer u dat activeert. Via het iOS-deelmenu kiest u zelf waar een bestand heen gaat (bijv. Bestanden-app, e-mail). Staat de gekozen locatie in iCloud Drive, dan gelden daarvoor de voorwaarden van Apple.</p>
+<h3>App Store en aankoop</h3><p>Bij het downloaden van de app uit de App Store verwerkt Apple gegevens zoals uw Apple ID en het aankoopproces. De aanbieder heeft daar geen invloed op. Details: <a href="https://www.apple.com/legal/privacy/" rel="noopener">Privacybeleid van Apple</a>.</p><p>De volledige versie wordt als in-app-aankoop via Apple afgehandeld. De app weet alleen of de volledige versie is gekocht – betaal- en accountgegevens verwerkt uitsluitend Apple.</p>
+<h3>Verwijderen</h3><p>Als u de app verwijdert, worden alle in de app opgeslagen gegevens gewist. Back-upbestanden die u in een eigen map hebt opgeslagen, verwijdert u daar zelf.</p><h3>Uw rechten</h3><p>Op grond van de AVG hebt u recht op inzage, rectificatie, verwijdering, beperking van de verwerking en bezwaar, en het recht een klacht in te dienen bij een toezichthouder. Omdat de aanbieder geen gegevens van u ontvangt, beschikt hij doorgaans niet over gegevens over uw persoon. Richt vragen aan het bovenstaande adres.</p><h3>Hosting van deze pagina</h3><p>Deze pagina wordt geleverd via GitHub Pages. GitHub kan technisch gezien verbindingsgegevens (bijv. IP-adres) verwerken. De pagina zelf laadt geen externe lettertypen, scripts of trackers en plaatst geen cookies.</p><p class="stand">Stand: december 2026</p></section>
+<section class="card" id="sup-nl"><p class="eyebrow">Support</p><h2>Support &amp; hulp</h2><p class="lead">Vragen, fouten of wensen? Schrijf naar <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a>. Vermeld de appversie (Instellingen, onderaan) en uw apparaat.</p><div class="faq">
+<details><summary>Wat kan de gratis versie?</summary><p>Tot 10 magazijnlocaties en één vestiging – tellen, magazijnplan, planning en geschiedenis zijn volledig bruikbaar. De volledige versie (eenmalige aankoop, geen abonnement, € 9,99) ontgrendelt onbeperkt veel locaties, meerdere vestigingen, Excel-export en -import, scannen, productfoto&#x27;s, locatielabels en eigen logo en bedrijfsgegevens.</p></details>
+<details><summary>Hoe koop ik de volledige versie?</summary><p>In de app onder Instellingen → Volledige versie → “Ontgrendelen”. De aankoop verloopt als in-app-aankoop via Apple en wordt eenmalig in rekening gebracht.</p></details>
+<details><summary>Ik heb een nieuw apparaat – hoe krijg ik de volledige versie terug?</summary><p>Meld u aan met dezelfde Apple ID en tik op Instellingen → Volledige versie → “Aankoop herstellen”. U betaalt niet opnieuw.</p></details>
+<details><summary>Hoe wissel ik een code in?</summary><p>Open de App Store → tik op uw profielfoto → “Cadeaubon of code inwisselen” en voer de code in. Tik daarna in de app op “Aankoop herstellen”.</p></details>
+<details><summary>Hoe probeer ik de app uit?</summary><p>Tik op de startpagina op “Proberen met voorbeeldgegevens”. De voorbeeldgegevens verwijdert u onder Instellingen → Help &amp; voorbeeldgegevens.</p></details>
+<details><summary>Hoe maak ik een back-up?</summary><p>De app maakt elke nacht om 0:00 automatisch een back-up. Onder Instellingen → Opslaglocatie kunt u extra een map kiezen, bijv. in iCloud Drive. Elke back-up komt dan ook daar terecht.</p></details>
+<details><summary>Hoe zet ik mijn gegevens over naar een nieuw apparaat?</summary><p>Op het oude apparaat: “Geschiedenis &amp; export” → “Back-up opslaan”; op het nieuwe → “Back-up laden” en kies het bestand.</p></details>
+<details><summary>Hoe benoem ik magazijnlocaties?</summary><p>Eerste letter = blok, tweede = rij, cijfer = vak. “AB3” is blok A, rij B, vak 3. Schrijfwijzen als “A-B-03” worden ook herkend.</p></details>
+<details><summary>Hoe krijg ik de telling in Excel?</summary><p>Op de pagina “Vandaag” → “Telling van vandaag → Excel”, of kies onder “Geschiedenis &amp; export” een periode en tik op “Excel”.</p></details>
+<details><summary>Kan ik artikelen uit Excel importeren?</summary><p>Ja, in de volledige versie: Artikelen → “Excel importeren”. De app herkent de kolommen zelf; onder “Sjabloon downloaden” vindt u een passend Excel-bestand.</p></details>
+<details><summary>Hoe print ik locatielabels?</summary><p>In de volledige versie: Magazijnplan → “Labels printen”. De QR-code op het label opent bij het scannen direct de locatie.</p></details>
+<details><summary>Kan ik mijn bedrijfslogo gebruiken?</summary><p>Ja, in de volledige versie onder Instellingen → Weergave. Daar stelt u ook de kleuren in.</p></details>
+</div></section>
+<p class="foot">Countivo (voorheen Lagerplatz-Kontrolle) · Marc Schwarz, Urmitz</p></div>
+<div class="lang" data-l="fr" lang="fr">
+<nav class="tabs"><a href="#priv-fr">Confidentialité</a><a href="#sup-fr">Assistance</a></nav>
+<section class="card" id="priv-fr"><p class="eyebrow">Confidentialité</p><h2>Politique de confidentialité</h2><p class="lead">En bref : l&#x27;application ne collecte aucune donnée personnelle. Tout ce que vous saisissez reste sur votre appareil.</p>
+<h3>Responsable</h3><p>Marc Schwarz<br>Im Hofacker 7a<br>56220 Urmitz<br>E-mail: <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a></p>
+<h3>Données traitées par l&#x27;application</h3><p>Les articles, emplacements, comptages, planifications, photos de produits, réglages et sauvegardes sont enregistrés exclusivement en local sur votre appareil. Le fournisseur de l&#x27;application n&#x27;y a pas accès. L&#x27;application n&#x27;a ni serveur, ni compte utilisateur, ni service d&#x27;analyse ou de publicité, et ne dépose aucun cookie.</p><h3>Autorisations</h3><ul><li><b>Appareil photo</b>: uniquement pour prendre des photos de produits et scanner des codes-barres, des QR codes et des étiquettes d&#x27;emplacement. L&#x27;image de la caméra est traitée uniquement sur l&#x27;appareil et n&#x27;est ni enregistrée ni transmise.</li><li><b>Photos</b>: uniquement pour choisir des photos de produits ou un logo d&#x27;entreprise.</li><li><b>Fichiers / dossiers</b>: uniquement si vous choisissez vous-même un emplacement de stockage dans les réglages ou un fichier Excel/CSV à importer. L&#x27;application y dépose les sauvegardes et, sur demande, les exports.</li></ul><p>Vous pouvez retirer chaque autorisation à tout moment dans les réglages iOS.</p>
+<h3>Export et partage</h3><p>Les fichiers Excel, CSV et PDF ainsi que les sauvegardes ne sont créés que si vous le déclenchez. Via le menu de partage iOS, vous choisissez vous-même la destination d&#x27;un fichier (p. ex. app Fichiers, e-mail). Si l&#x27;emplacement choisi se trouve dans iCloud Drive, les conditions d&#x27;Apple s&#x27;appliquent.</p>
+<h3>App Store et achat</h3><p>Lors du téléchargement depuis l&#x27;App Store, Apple traite des données telles que votre identifiant Apple et la transaction d&#x27;achat. Le fournisseur n&#x27;a aucune influence à ce sujet. Détails : <a href="https://www.apple.com/legal/privacy/" rel="noopener">Politique de confidentialité d&#x27;Apple</a>.</p><p>La version complète est vendue en achat intégré via Apple. L&#x27;application sait seulement si la version complète a été achetée – les données de paiement et de compte sont traitées uniquement par Apple.</p>
+<h3>Suppression</h3><p>Si vous supprimez l&#x27;application, toutes les données qu&#x27;elle contient sont effacées. Les fichiers de sauvegarde que vous avez placés dans un dossier personnel, vous les supprimez vous-même.</p><h3>Vos droits</h3><p>Conformément au RGPD, vous avez le droit d&#x27;accès, de rectification, d&#x27;effacement, de limitation du traitement et d&#x27;opposition, ainsi que le droit d&#x27;introduire une réclamation auprès d&#x27;une autorité de protection des données. Le fournisseur ne recevant aucune donnée de votre part, il ne détient en règle générale aucune donnée vous concernant. Adressez vos questions à l&#x27;adresse ci-dessus.</p><h3>Hébergement de cette page</h3><p>Cette page est diffusée via GitHub Pages. GitHub peut, pour des raisons techniques, traiter des données de connexion (p. ex. l&#x27;adresse IP). La page elle-même ne charge ni polices externes, ni scripts, ni traceurs et ne dépose aucun cookie.</p><p class="stand">Version : décembre 2026</p></section>
+<section class="card" id="sup-fr"><p class="eyebrow">Assistance</p><h2>Assistance &amp; aide</h2><p class="lead">Questions, erreurs ou souhaits ? Écrivez à <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a>. Indiquez la version de l&#x27;application (Réglages, en bas) et votre appareil.</p><div class="faq">
+<details><summary>Que propose la version gratuite ?</summary><p>Jusqu&#x27;à 10 emplacements et un site – comptage, plan de stockage, planification et historique sont pleinement utilisables. La version complète (achat unique, sans abonnement, 9,99 €) débloque un nombre illimité d&#x27;emplacements, plusieurs sites, l&#x27;export et l&#x27;import Excel, le scan, les photos de produits, les étiquettes d&#x27;emplacement ainsi que votre propre logo et les informations de l&#x27;entreprise.</p></details>
+<details><summary>Comment acheter la version complète ?</summary><p>Dans l&#x27;application : Réglages → Version complète → « Débloquer ». L&#x27;achat se fait en achat intégré via Apple et n&#x27;est facturé qu&#x27;une fois.</p></details>
+<details><summary>J&#x27;ai un nouvel appareil – comment récupérer la version complète ?</summary><p>Connectez-vous avec le même identifiant Apple, puis touchez Réglages → Version complète → « Restaurer l&#x27;achat ». L&#x27;achat n&#x27;est pas facturé à nouveau.</p></details>
+<details><summary>Comment utiliser un code ?</summary><p>Ouvrez l&#x27;App Store → touchez votre photo de profil → « Utiliser une carte cadeau ou un code » et saisissez le code. Touchez ensuite « Restaurer l&#x27;achat » dans l&#x27;application.</p></details>
+<details><summary>Comment essayer l&#x27;application ?</summary><p>Sur la page d&#x27;accueil, touchez « Essayer avec des données d&#x27;exemple ». Vous les supprimez sous Réglages → Aide &amp; données d&#x27;exemple.</p></details>
+<details><summary>Comment sauvegarder mes données ?</summary><p>L&#x27;application sauvegarde automatiquement chaque nuit à 0 h 00. Sous Réglages → Emplacement de stockage, vous pouvez en plus choisir un dossier, p. ex. dans iCloud Drive. Chaque sauvegarde y est alors également déposée.</p></details>
+<details><summary>Comment transférer mes données vers un nouvel appareil ?</summary><p>Sur l&#x27;ancien appareil : « Historique &amp; export » → « Enregistrer la sauvegarde » ; sur le nouveau → « Charger la sauvegarde » et choisissez le fichier.</p></details>
+<details><summary>Comment nommer les emplacements ?</summary><p>Première lettre = bloc, deuxième = rangée, nombre = case. « AB3 » est le bloc A, rangée B, case 3. Les écritures comme « A-B-03 » sont aussi reconnues.</p></details>
+<details><summary>Comment obtenir le comptage dans Excel ?</summary><p>Sur la page « Aujourd&#x27;hui » → « Comptage du jour → Excel », ou choisissez une période sous « Historique &amp; export » et touchez « Excel ».</p></details>
+<details><summary>Puis-je importer des articles depuis Excel ?</summary><p>Oui, dans la version complète : Articles → « Importer Excel ». L&#x27;application reconnaît elle-même les colonnes ; sous « Télécharger le modèle », vous trouvez un fichier Excel adapté.</p></details>
+<details><summary>Comment imprimer les étiquettes d&#x27;emplacement ?</summary><p>Dans la version complète : Plan de stockage → « Imprimer les étiquettes ». Le QR code de l&#x27;étiquette ouvre directement l&#x27;emplacement lorsqu&#x27;on le scanne.</p></details>
+<details><summary>Puis-je utiliser le logo de mon entreprise ?</summary><p>Oui, dans la version complète sous Réglages → Apparence. Vous y réglez aussi les couleurs.</p></details>
+</div></section>
+<p class="foot">Countivo (anciennement Lagerplatz-Kontrolle) · Marc Schwarz, Urmitz</p></div>
+<div class="lang" data-l="es" lang="es">
+<nav class="tabs"><a href="#priv-es">Privacidad</a><a href="#sup-es">Soporte</a></nav>
+<section class="card" id="priv-es"><p class="eyebrow">Privacidad</p><h2>Política de privacidad</h2><p class="lead">En resumen: la app no recopila datos personales. Todo lo que introduce permanece en su dispositivo.</p>
+<h3>Responsable</h3><p>Marc Schwarz<br>Im Hofacker 7a<br>56220 Urmitz<br>Correo electrónico: <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a></p>
+<h3>Qué datos trata la app</h3><p>Los artículos, ubicaciones, recuentos, planificaciones, fotos de productos, ajustes y copias de seguridad se guardan exclusivamente en local en su dispositivo. El proveedor de la app no tiene acceso a ellos. La app no tiene servidores, ni cuenta de usuario, ni servicios de análisis o publicidad, y no usa cookies.</p><h3>Permisos</h3><ul><li><b>Cámara</b>: solo para hacer fotos de productos y escanear códigos de barras, códigos QR y etiquetas de ubicación. La imagen de la cámara se procesa solo en el dispositivo y no se guarda ni se transmite.</li><li><b>Fotos</b>: solo para elegir fotos de productos o un logotipo de empresa.</li><li><b>Archivos / carpetas</b>: solo si usted elige en los ajustes una ubicación de almacenamiento o un archivo Excel/CSV para importar. La app guarda allí las copias de seguridad y, si lo desea, las exportaciones.</li></ul><p>Puede retirar cualquier permiso en cualquier momento en los ajustes de iOS.</p>
+<h3>Exportación y uso compartido</h3><p>Los archivos Excel, CSV y PDF y las copias de seguridad solo se crean cuando usted lo activa. Mediante el menú Compartir de iOS usted elige adónde va un archivo (p. ej. app Archivos, correo). Si la ubicación elegida está en iCloud Drive, se aplican las condiciones de Apple.</p>
+<h3>App Store y compra</h3><p>Al descargar la app desde el App Store, Apple trata datos como su ID de Apple y el proceso de compra. El proveedor no tiene influencia sobre ello. Detalles: <a href="https://www.apple.com/legal/privacy/" rel="noopener">Política de privacidad de Apple</a>.</p><p>La versión completa se vende como compra dentro de la app a través de Apple. La app solo sabe si se compró la versión completa; los datos de pago y de cuenta los trata únicamente Apple.</p>
+<h3>Eliminación</h3><p>Si elimina la app, se borran todos los datos guardados en ella. Los archivos de copia de seguridad que haya guardado en una carpeta propia los elimina usted mismo allí.</p><h3>Sus derechos</h3><p>Conforme al RGPD tiene derecho de acceso, rectificación, supresión, limitación del tratamiento y oposición, así como a presentar una reclamación ante una autoridad de protección de datos. Como el proveedor no recibe datos suyos, por lo general no dispone de datos sobre su persona. Dirija sus preguntas a la dirección indicada arriba.</p><h3>Alojamiento de esta página</h3><p>Esta página se sirve a través de GitHub Pages. GitHub puede tratar técnicamente datos de conexión (p. ej. la dirección IP). La propia página no carga fuentes, scripts ni rastreadores externos y no usa cookies.</p><p class="stand">Fecha: diciembre de 2026</p></section>
+<section class="card" id="sup-es"><p class="eyebrow">Soporte</p><h2>Soporte y ayuda</h2><p class="lead">¿Preguntas, errores o deseos? Escriba a <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a>. Indique la versión de la app (Ajustes, al final) y su dispositivo.</p><div class="faq">
+<details><summary>¿Qué incluye la versión gratuita?</summary><p>Hasta 10 ubicaciones y una planta: contar, plano de almacén, planificación e historial se pueden usar por completo. La versión completa (compra única, sin suscripción, 9,99 €) desbloquea ubicaciones ilimitadas, varias plantas, exportación e importación de Excel, escaneo, fotos de productos, etiquetas de ubicación y logotipo y datos de empresa propios.</p></details>
+<details><summary>¿Cómo compro la versión completa?</summary><p>En la app: Ajustes → Versión completa → «Desbloquear». Es una compra dentro de la app a través de Apple y se cobra una sola vez.</p></details>
+<details><summary>Tengo un dispositivo nuevo: ¿cómo recupero la versión completa?</summary><p>Inicie sesión con el mismo ID de Apple y toque Ajustes → Versión completa → «Restaurar compra». No se vuelve a cobrar.</p></details>
+<details><summary>¿Cómo canjeo un código?</summary><p>Abra el App Store → toque su foto de perfil → «Canjear tarjeta regalo o código» e introduzca el código. Después toque «Restaurar compra» en la app.</p></details>
+<details><summary>¿Cómo pruebo la app?</summary><p>En la página de inicio toque «Probar con datos de ejemplo». Puede eliminarlos en Ajustes → Ayuda y datos de ejemplo.</p></details>
+<details><summary>¿Cómo hago una copia de seguridad?</summary><p>La app hace una copia automática cada noche a las 0:00. En Ajustes → Ubicación de almacenamiento puede elegir además una carpeta, p. ej. en iCloud Drive. Cada copia se guarda también allí.</p></details>
+<details><summary>¿Cómo paso mis datos a un dispositivo nuevo?</summary><p>En el dispositivo antiguo: «Historial y exportación» → «Guardar copia»; en el nuevo → «Cargar copia» y elija el archivo.</p></details>
+<details><summary>¿Cómo nombro las ubicaciones?</summary><p>Primera letra = bloque, segunda = fila, número = casilla. «AB3» es bloque A, fila B, casilla 3. También se reconocen grafías como «A-B-03».</p></details>
+<details><summary>¿Cómo llevo el recuento a Excel?</summary><p>En la página «Hoy» → «Recuento de hoy → Excel», o elija un periodo en «Historial y exportación» y toque «Excel».</p></details>
+<details><summary>¿Puedo importar artículos desde Excel?</summary><p>Sí, en la versión completa: Artículos → «Importar Excel». La app reconoce las columnas por sí sola; en «Descargar plantilla» hay un archivo Excel adecuado.</p></details>
+<details><summary>¿Cómo imprimo las etiquetas de ubicación?</summary><p>En la versión completa: Plano de almacén → «Imprimir etiquetas». El código QR de la etiqueta abre directamente la ubicación al escanearlo.</p></details>
+<details><summary>¿Puedo usar el logotipo de mi empresa?</summary><p>Sí, en la versión completa en Ajustes → Apariencia. Allí también ajusta los colores.</p></details>
+</div></section>
+<p class="foot">Countivo (antes Lagerplatz-Kontrolle) · Marc Schwarz, Urmitz</p></div>
+</main>
+<script>
+(function(){var S=["de","en","pl","nl","fr","es"],d=document.documentElement;
+function pick(){var q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1],h=(location.hash.match(/^#(?:priv|sup)-([a-z]{2})/)||[])[1],s;
+try{s=localStorage.getItem("cv-lang")}catch(e){}
+var n=((navigator.language||"de").slice(0,2)).toLowerCase();
+return [q,h,s,n].filter(function(x){return S.indexOf(x)>-1})[0]||"en"}
+function set(l,save){d.lang=l;document.querySelectorAll("[data-sw]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.sw===l)});
+if(save)try{localStorage.setItem("cv-lang",l)}catch(e){}}
+document.querySelectorAll("[data-sw]").forEach(function(b){b.onclick=function(){set(b.dataset.sw,true);history.replaceState(null,"","?lang="+b.dataset.sw)}});
+set(pick(),false);
+})();
+</script></body></html>
